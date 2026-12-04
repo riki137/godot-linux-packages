@@ -452,6 +452,68 @@ Description: Godot Engine Beta: free 2D and 3D game engine, official build
  It's a small installer: it downloads Godot from github.com/godotengine/godot-builds
  and adds the godot-linux-packages repository for updates.
 
+Package: godot-engine-beta
+Architecture: amd64
+Version: 4.8~rc2-3
+Priority: optional
+Section: devel
+Maintainer: riki137 <riki137@users.noreply.github.com>
+Installed-Size: 8
+Depends: curl, unzip, ca-certificates
+Filename: ./godot-engine-beta_4.8~rc2-3_amd64.deb
+Size: 7168
+MD5sum: 70926509b18a447bc5f03ad1fb886b45
+SHA1: 30345ae533110b2d82de1a092b210708778b96a5
+SHA256: 4fd9d69deba4fd23d6185a8df6ea154036a27b8617cb5e32cf8175fc8a850e66
+SHA512: de460ab08860a37175aa186ab9b31bae6ec7fcdf3e487fc1bdde16fd7006334724af25ffd7f6b72b69c81d67d553bbafed05e3572d780700d7f8121cf4d4db07
+Homepage: https://github.com/riki137/godot-linux-packages
+Description: Godot Engine Beta: free 2D and 3D game engine, official build
+ Godot is a free and open source engine for making 2D and 3D games.
+ .
+ This package gives you:
+ .
+ - the official Godot 4.8-rc2 build for x86_64, checked against its SHA-512
+ .
+ - Godot in your app menu, opening your .godot projects
+ .
+ - the godot-beta and godot commands
+ .
+ - new Godot releases with your normal system updates
+ .
+ It's a small installer: it downloads Godot from github.com/godotengine/godot-builds
+ and adds the godot-linux-packages repository for updates.
+
+Package: godot-engine-beta
+Architecture: arm64
+Version: 4.8~rc2-3
+Priority: optional
+Section: devel
+Maintainer: riki137 <riki137@users.noreply.github.com>
+Installed-Size: 8
+Depends: curl, unzip, ca-certificates
+Filename: ./godot-engine-beta_4.8~rc2-3_arm64.deb
+Size: 7162
+MD5sum: 2fa3cfeb2744f4511fe35e4bc2510555
+SHA1: 32b266816d41f1492eae211836522a9b336c8b02
+SHA256: 164df70d3d13f091103db1122f3870d915c69480b84ed7b706b9f4a7bcddb7cc
+SHA512: 70496a05c0ca3d7817963d1f16bccd4a1c3cb530c1fb80f45132e215bea9f88408f1c06b749c99b4ff4fe1ee7a7cbee569ba09520050c552b6358c51a29cf126
+Homepage: https://github.com/riki137/godot-linux-packages
+Description: Godot Engine Beta: free 2D and 3D game engine, official build
+ Godot is a free and open source engine for making 2D and 3D games.
+ .
+ This package gives you:
+ .
+ - the official Godot 4.8-rc2 build for arm64, checked against its SHA-512
+ .
+ - Godot in your app menu, opening your .godot projects
+ .
+ - the godot-beta and godot commands
+ .
+ - new Godot releases with your normal system updates
+ .
+ It's a small installer: it downloads Godot from github.com/godotengine/godot-builds
+ and adds the godot-linux-packages repository for updates.
+
 Package: godot-engine-dotnet-beta
 Architecture: amd64
 Version: 4.8~beta1-1
@@ -912,6 +974,70 @@ Description: Godot Engine Beta (.NET): free 2D and 3D game engine, official buil
  This package gives you:
  .
  - the official Godot 4.8-rc1 build for arm64, checked against its SHA-512
+ .
+ - Godot in your app menu, opening your .godot projects
+ .
+ - the godot-dotnet-beta and godot commands
+ .
+ - new Godot releases with your normal system updates
+ .
+ It's a small installer: it downloads Godot from github.com/godotengine/godot-builds
+ and adds the godot-linux-packages repository for updates.
+
+Package: godot-engine-dotnet-beta
+Architecture: amd64
+Version: 4.8~rc2-3
+Priority: optional
+Section: devel
+Maintainer: riki137 <riki137@users.noreply.github.com>
+Installed-Size: 8
+Depends: curl, unzip, ca-certificates
+Recommends: dotnet-sdk-10.0 | dotnet-sdk-9.0 | dotnet-sdk-8.0
+Filename: ./godot-engine-dotnet-beta_4.8~rc2-3_amd64.deb
+Size: 7272
+MD5sum: 4836639f86346a121b985e6113bffb49
+SHA1: 27a3c63c4d98226e487e21fecf08618f583b3cec
+SHA256: 21364701bc98a0ecb54364253dbfd9b048dfd1064ac89681b5dcf2a138dab173
+SHA512: bd32c647709b75a3969b8920b57cca9fd44795399a7ee60b4c9edff89aa120d6d871b313dc78f112a3a84fa3f8269f2452ff2c2f29f1f136a403a68b1d7cbc44
+Homepage: https://github.com/riki137/godot-linux-packages
+Description: Godot Engine Beta (.NET): free 2D and 3D game engine, official build
+ Godot is a free and open source engine for making 2D and 3D games. This is the .NET build, for writing games in C#.
+ .
+ This package gives you:
+ .
+ - the official Godot 4.8-rc2 build for x86_64, checked against its SHA-512
+ .
+ - Godot in your app menu, opening your .godot projects
+ .
+ - the godot-dotnet-beta and godot commands
+ .
+ - new Godot releases with your normal system updates
+ .
+ It's a small installer: it downloads Godot from github.com/godotengine/godot-builds
+ and adds the godot-linux-packages repository for updates.
+
+Package: godot-engine-dotnet-beta
+Architecture: arm64
+Version: 4.8~rc2-3
+Priority: optional
+Section: devel
+Maintainer: riki137 <riki137@users.noreply.github.com>
+Installed-Size: 8
+Depends: curl, unzip, ca-certificates
+Recommends: dotnet-sdk-10.0 | dotnet-sdk-9.0 | dotnet-sdk-8.0
+Filename: ./godot-engine-dotnet-beta_4.8~rc2-3_arm64.deb
+Size: 7270
+MD5sum: 37d460c5c8b2f1e913d97e77aea967f8
+SHA1: f29cdd33e0f0a679939a2331543017cd903241a0
+SHA256: 04320f80e3249ad6465efc81928a593393b5b71d70d6745a1fb11249dd35b914
+SHA512: af061678a9d6ac7eacf77819826603a72aa524d0b1de4d951d3718335c3d1df9d1406df265853f2b82c10d0d901f703027aef56827815adffe7e6da669f41cb7
+Homepage: https://github.com/riki137/godot-linux-packages
+Description: Godot Engine Beta (.NET): free 2D and 3D game engine, official build
+ Godot is a free and open source engine for making 2D and 3D games. This is the .NET build, for writing games in C#.
+ .
+ This package gives you:
+ .
+ - the official Godot 4.8-rc2 build for arm64, checked against its SHA-512
  .
  - Godot in your app menu, opening your .godot projects
  .
