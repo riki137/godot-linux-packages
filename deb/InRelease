@@ -1,70 +1,70 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
-Date: Tue, 08 Dec 2026 18:19:59 +0000
+Date: Fri, 11 Dec 2026 05:51:44 +0000
 Label: Godot Engine
 Origin: godot-linux-packages
 MD5Sum:
- 92121acb55ce7d9fd01a8af92167321d            61290 Packages
- af81caaf4c0280b2f08828eec86cd891            10614 Packages.gz
- 27c83b41accb8c9f4beb0b88f7d40460             4276 dists/stable/Release
- aace1b44e9b1540494a4bfeea85db6c1            30658 dists/stable/main/binary-amd64/Packages
- f02bbb6345da9a8280170d27451e5bf1             5755 dists/stable/main/binary-amd64/Packages.gz
- 39cf5c1cebcc60d864cc5e4a75b12c2c            30632 dists/stable/main/binary-arm64/Packages
- 42499a6f276e9cdf16a3024966c45185             5758 dists/stable/main/binary-arm64/Packages.gz
- 6bb25be6d32a49ecac88189cfbf3e58b             8145 dists/stable/main/dep11/Components-amd64.yml
- 9899177d472232545d75c5890cc14800             1221 dists/stable/main/dep11/Components-amd64.yml.gz
- 6bb25be6d32a49ecac88189cfbf3e58b             8145 dists/stable/main/dep11/Components-arm64.yml
- 97da4feb16376955fc8a9365e3af36f8             1221 dists/stable/main/dep11/Components-arm64.yml.gz
+ 486fbeee7a0efa908de61858cfd91385            71192 Packages
+ fb9c941b97f593ca6d651cf597b16965            12118 Packages.gz
+ f59f34c5dc211ccdead433023b3c3c1d             4276 dists/stable/Release
+ 45f3f5f4e8ce1c450f308f2c30b430fc            35611 dists/stable/main/binary-amd64/Packages
+ b677cb79cc02be9046549e9eb682c220             6511 dists/stable/main/binary-amd64/Packages.gz
+ 4ee05dc9d353bffa7605d35978e5854f            35581 dists/stable/main/binary-arm64/Packages
+ 98fb80399d926f2fb84a1f2ace02f6a5             6512 dists/stable/main/binary-arm64/Packages.gz
+ 0c410cf40e9668300200e0251bc253d4             8149 dists/stable/main/dep11/Components-amd64.yml
+ cfe3f0c02595db83f357a8444c149fd3             1183 dists/stable/main/dep11/Components-amd64.yml.gz
+ 0c410cf40e9668300200e0251bc253d4             8149 dists/stable/main/dep11/Components-arm64.yml
+ c9c60941e3e0abd8567b6ecc27c6ea13             1183 dists/stable/main/dep11/Components-arm64.yml.gz
 SHA1:
- a91d3812982cbc46bd46b57a618cc086fc5c9e06            61290 Packages
- 4a4e695ad336b4d95464408b8cab776e092bbb2e            10614 Packages.gz
- 90af61d6647980d08640a78d1b17c2c479df87bc             4276 dists/stable/Release
- 904be8e05489dc282e0ad86c52fe5715c1d9777a            30658 dists/stable/main/binary-amd64/Packages
- 54e355889d94976d1c674d45d15e65401a92be73             5755 dists/stable/main/binary-amd64/Packages.gz
- 0bdb236f1f05c3ed93bd9d442d3aa04b3db2f2dd            30632 dists/stable/main/binary-arm64/Packages
- 1c83c513686757a9314b7237d2f28421d5e0920d             5758 dists/stable/main/binary-arm64/Packages.gz
- 0b3fa073320e5f4fd0ecaab7345a5e73ec0b12e4             8145 dists/stable/main/dep11/Components-amd64.yml
- 173c52c2ed91c60b61c64a8181299b92ada2cf41             1221 dists/stable/main/dep11/Components-amd64.yml.gz
- 0b3fa073320e5f4fd0ecaab7345a5e73ec0b12e4             8145 dists/stable/main/dep11/Components-arm64.yml
- 66bdccd6f2d272520e1422a0953dd3397fca310d             1221 dists/stable/main/dep11/Components-arm64.yml.gz
+ e3abedeadb6cb3cb90ae570b3e5083283ffd2b68            71192 Packages
+ 0d949e820af64c9d44a9e0c8ab67bf8de3c02a37            12118 Packages.gz
+ 7c34ce19bd3f94dbcab20d6d13ae854776462d17             4276 dists/stable/Release
+ 1d4a33b30a74247e0ab2aa86ff59ccc6cbcf3d00            35611 dists/stable/main/binary-amd64/Packages
+ fb1d30bac28bf962c2faad050a11b0a54a5d0123             6511 dists/stable/main/binary-amd64/Packages.gz
+ df58816148fc504a4ddc9da1f0c26473961d3367            35581 dists/stable/main/binary-arm64/Packages
+ 0f419c968b92dccab57ee726fa68d13131bad1d5             6512 dists/stable/main/binary-arm64/Packages.gz
+ 756e5dd3cb907d30ff04ab5575d5b8d708d52999             8149 dists/stable/main/dep11/Components-amd64.yml
+ e6bd60b444092e0ef1a29d58b4dbd3aff40d45be             1183 dists/stable/main/dep11/Components-amd64.yml.gz
+ 756e5dd3cb907d30ff04ab5575d5b8d708d52999             8149 dists/stable/main/dep11/Components-arm64.yml
+ 552f117183ae50d4eb6b230369b540de78847f83             1183 dists/stable/main/dep11/Components-arm64.yml.gz
 SHA256:
- 1673d24cfc68def58dca42a690e8294a444a7071e6d414c1c71abb665d33aae2            61290 Packages
- 27e8699cd9805776d455cad0292e2717a68c923fb2edffe31ed37ba5cdbdd158            10614 Packages.gz
- b1536a6f6a6be30e75e8a35f3f1e3d92cd5cf0ca608a2f7f3e09ca8c8af7cde3             4276 dists/stable/Release
- 1cb83d328fc157a9c3d94c9fe92681b1dd9e552763c052745283c43f60ebb626            30658 dists/stable/main/binary-amd64/Packages
- 749d69c43d059d427bb70f374100be54a14fab0125be463676884c417b49eda3             5755 dists/stable/main/binary-amd64/Packages.gz
- f38e386608266417f6244cb3b5a420e3c9583c926a464ad43250071880c6006e            30632 dists/stable/main/binary-arm64/Packages
- 93cda99f9881b64ae40568a17b5334821933c5f00249a9ffdb473bf7423ce7d8             5758 dists/stable/main/binary-arm64/Packages.gz
- cb3112e19bae01029ddd19f64d0bc8ac516992971e8e675b58988cbeeb2faac6             8145 dists/stable/main/dep11/Components-amd64.yml
- bd8d4415a64b06f0adea5efd1468008d5d8b7df7ee822aeb3ef3606d2aaf26a6             1221 dists/stable/main/dep11/Components-amd64.yml.gz
- cb3112e19bae01029ddd19f64d0bc8ac516992971e8e675b58988cbeeb2faac6             8145 dists/stable/main/dep11/Components-arm64.yml
- 9a7d35d61e8ed23b52c35b3bc59498eb958fdb05f88b47df301bd5de1334e3fc             1221 dists/stable/main/dep11/Components-arm64.yml.gz
+ 52bcea1795857c9c404c7308b14f75f4e46bd250030b841b935d497761c0516d            71192 Packages
+ 8afe252ab8d989a8c2a14f6e35dbe9524fe7252b3eaa3712176aaef80bc12f90            12118 Packages.gz
+ ce46bc5649c66990910261e77162b92577ee84330e92942cefb267edbf6cd73b             4276 dists/stable/Release
+ 52f2236ce7012f8c316fabff0240e7150bfa86e7d4b3b4e7769434d754205706            35611 dists/stable/main/binary-amd64/Packages
+ 34951ae95f6b52765d2f482fba0687c061d35f59a5b475bc1fbfb19b23dc3d68             6511 dists/stable/main/binary-amd64/Packages.gz
+ 2689956b583b53d5c21cccab29ad583c0e0b5412f81d91dff06f9d509731f424            35581 dists/stable/main/binary-arm64/Packages
+ 1a0752ff426bfe8aeac71900dc3959df0dbd0544dab68e9c562b56777e894be9             6512 dists/stable/main/binary-arm64/Packages.gz
+ 2cb965574b5bed5ab35e4318d382f6904aa1f94da122a615e3dd02699d4d1f13             8149 dists/stable/main/dep11/Components-amd64.yml
+ feb10b7352d8dd43f1edeb53c15b07b0cbc0ae0dcecef7dc68844a3cb964d1f2             1183 dists/stable/main/dep11/Components-amd64.yml.gz
+ 2cb965574b5bed5ab35e4318d382f6904aa1f94da122a615e3dd02699d4d1f13             8149 dists/stable/main/dep11/Components-arm64.yml
+ eda15a293f3710dd7c15133f45c8930acb81359fdd63a3844b97bd1849ab944b             1183 dists/stable/main/dep11/Components-arm64.yml.gz
 SHA512:
- 19f68f35f40e78e9dd9120ba03536a7513b41a474afdb5566a2b4bf1dc6cd703e41c6d4079f4ae8e85f024d9d1d9a8d34a967149b2ff39ccece7745165e24668            61290 Packages
- 5025268133149ea4ddf43d99e9b6525c2df5574338d394f363ff6fffc3175a3d267789a22766928a38cc271f86f4d5f4620af820ecd5afa2f8fa4f3ed8e7e7bb            10614 Packages.gz
- 4c8841042fe685ec81e569b71d181f221b87d16f705c853d00e2a0b06644d05a8fb1bc26862bf667f1be841cee6f979832aad8ec4bc1558d8ba6b1de6f40846e             4276 dists/stable/Release
- cdb44ce091fe01ce90170be54e7c96d2d2239787b5488b0e45d36c4c38700beb959dbee0ef4880c5dac2a51d72fe592becf858aa4ed0bd606eb825ad5f41ffda            30658 dists/stable/main/binary-amd64/Packages
- 54169772db984051027c7b61737ce3c25d9a674774a966283478c1e654e41cd2a336207f78edf83215b2cea50e63c6b524cd0ed53d2c0618fd8a5b6faec332fe             5755 dists/stable/main/binary-amd64/Packages.gz
- 6b163c5462878bea95126b3a1e08507ed8733ce71ec09be9ff2c0b8b7b1da423ab5df3c554749fb5ccd17c26dd013634fee1877c67e8eabf42fc7dc4e3c98b0c            30632 dists/stable/main/binary-arm64/Packages
- 92c9dbc51eb174f165c6fb22c47095de58b7e03d5d6fa9d26b22d7ebbaa966bbe282738edf93c2a22617f0fb9247fc111cb942a5f4beb7453c896b733ac05c64             5758 dists/stable/main/binary-arm64/Packages.gz
- 38d913723c89090a2a6bf205769da584a3be5b83e308d3c63e34ea0e7a1e302f7c30d22b19eeafe8ff6861d25ae48e49270bd467a0d73282284b3adec75ea782             8145 dists/stable/main/dep11/Components-amd64.yml
- d4f1284ae4984f7c79a0407e523d89e6dbf5dcf6ccdecd63759dc5bb9e3158ff14a762c804f19bac4335c83616ddb1ba619a1463a0a1c10c881b7fbac9d52420             1221 dists/stable/main/dep11/Components-amd64.yml.gz
- 38d913723c89090a2a6bf205769da584a3be5b83e308d3c63e34ea0e7a1e302f7c30d22b19eeafe8ff6861d25ae48e49270bd467a0d73282284b3adec75ea782             8145 dists/stable/main/dep11/Components-arm64.yml
- 57903340bfb107c6859e3c35c7e4e40bf9e5e46ae6dfadf583dd05cb202acdcfb277e40ed94520e815bd908620a6684330c2bb0a85611554c867e8e0dacba87e             1221 dists/stable/main/dep11/Components-arm64.yml.gz
+ a862c423a2cf228571589b4dbae63d161f5077c11b117fc8ab236c0d54453ba9f71a460a486921a527ba480c4d68cffab324c6fad33dfc53a5a05dc49e0f818b            71192 Packages
+ fc66f2d61c2227b31804ee815581207aacdd785932fba9cdfa080d25d31b71b31acf614dc154e6241188c2cec3d9d4f1c6f31d6c6f1722a5e90c62a4ce72eefc            12118 Packages.gz
+ 72e66fcbc1b13bb26cc28faf6fe874970c148f0cacba84db244fade729ba43398c13deecb872f5d7ccf8159b2fc70ff48f206d7bf01a69fc58cd755bb91d5dee             4276 dists/stable/Release
+ 42f4667100f79b6ca36010660088c6b6e01c68b2f2876aa58ac0f34403a6e2e9c1ef71d16531b40d2508a3e64c0d93b1546c33c5508c69dcfa593a7beaf1713f            35611 dists/stable/main/binary-amd64/Packages
+ 740d16462aa68f104619d12eb8418321a6e5b25263641bd0279acaf28a2a97f4cb4bc01db64790c6415600bc3b37a0b994a9df8ff1f67c17f8313af35f78c86e             6511 dists/stable/main/binary-amd64/Packages.gz
+ a5138a342a32151dca613989b31929d7dff82b776f1619011908f17f9fe7a34073d0bc7ee7cc6c2ac10083483d5f5ba8b302a0eb234e1f972b4ea169c29b1035            35581 dists/stable/main/binary-arm64/Packages
+ da27ee42cdaf38184a3cf146999e296c66724bbc322eb1497c667533a5f09dba349c2356e434a2dbf81f2df46aa3112cc755770890ff5c711d8a25ddbe878155             6512 dists/stable/main/binary-arm64/Packages.gz
+ f2e07c15d4876d16c248ad9f5cf46077ba2445780acbd472c22203c6c39277db51aa53baaca088df184ce63dc7e72bc0d893b202f10a91d8b1043e7492546bf3             8149 dists/stable/main/dep11/Components-amd64.yml
+ 7a3250ab92866eda40a04c5b9077d7137b691c967d40f26dfece8555d604f6d5e7b1b68c6b027f9a96412d1c35e16ec37fa998973de926070a69cb08dadfa5b0             1183 dists/stable/main/dep11/Components-amd64.yml.gz
+ f2e07c15d4876d16c248ad9f5cf46077ba2445780acbd472c22203c6c39277db51aa53baaca088df184ce63dc7e72bc0d893b202f10a91d8b1043e7492546bf3             8149 dists/stable/main/dep11/Components-arm64.yml
+ e743766b6f84fc016149111fdc3a8959931e3672a4ce877d1d529c032c881f25cc3a541b132856710a240b3ee1f7e267daf267f58b9c7751478dc97e8b92f1e4             1183 dists/stable/main/dep11/Components-arm64.yml.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIyBAEBCgAdFiEEnkwZ/yJ2uo19P802PhBVqpI0CE0FAmsYSk8ACgkQPhBVqpI0
-CE3mng/45jTfzG6ymAVpoLQ+aL0CkqNLPatcdxez9B6jFlTD1AHXsEwTfJGE1Vdf
-RT20gd8qPzwhBBfvt8Qy3MDLRiZBsEPfejA89X+Lqv8L9ZKViYFb1wVk5L8VlYFe
-BK/UWqVIWsDyooC7LOO9W4Zf8OleQAlU74gZovmONConrHLgMOflKr/hBkVFkn+3
-vz7hhABwVEf9bFQ5N6XB97W38oTbf1DZJmBNvdqL8Ha66wmFoAOrcH6OOgrIffl2
-nSUaSTQ+ielEtGZAy9//F3kUN3gBw6g9R7+qOymeNMNuI3sLncNjU4xKSCMYExon
-Bu4ssQ6pq4JeXk6zNKi/I23SVWBUSgIDlA9B88vfzDPvWrPWSdKX8n3X+r/s2BFl
-MKw1Zk1TuxismH6ue3MeAb5X8f+eT6SC7N+Cy8tSUW/kGGPaONBuyWhagpDlVUkV
-S8M52X1WC8O4iNXD9TMKeoxLN4Zua+4uIbKqiyhrCTRxubAi2KdARiYxkB1gQ1gV
-AY63JfPYIUNVfKgaHtiIWkiZQQBe6N5Dk+KUxPhMt1XUR47ZTdVkFG0ILijF/MJa
-kY9fw6Zpxb+tMBX2pAf4yZQrO3BRbojM5I2sndek4B9Zlv/s5Q0bQ2D7yPM+uGkG
-mshbWa5MQGU3S7Hik4d/81M+XjB6lW7vpE2TnKHPjoWf39OtKw==
-=o2CW
+iQIzBAEBCgAdFiEEnkwZ/yJ2uo19P802PhBVqpI0CE0FAmsbj3AACgkQPhBVqpI0
+CE0fOhAAoVQjGENZudvWEzm/XAdTWcQyPIJEePTWbt0Dda871TAvlT43vHQHhs6i
+XNjIsIgCwXAQXr30WZBgsmtVjIUxg+rBFs0URBSN9MqRJWo0cugKzqveQSvq+LbG
+C9u8cx67SVo4DrvLKrh6a573Y+888jZuh6sIcXfJmKaq2PA0ayIL/1tM/KGa+niQ
+crt65NF7S3xaHXFeUlwdwyMtfhcATJnDt6x4IMgFIRUqevZJK12owyTPCcZXllTX
+0xKnXgZC0KEHDI84Gh9hagcZaDjlk2ta/f+yWXqpKsn0JM9xkat0X7AzzyU2mO16
+S2pPN2qrz1qqB4nu9rGJEl9Qqfg4/umIl6sFNgAbpFRFHkadhxS2lDwt83VaCb7z
+Fv8Rb73cyFiTI0d/WoB9KUiEABshsbR4SRbEqpq3IaYOqBDsAPj+5qNhLawnct6G
+iw0nTHWVeix+LHrBwWkfdmCQyXqiiqWHplnt8Bnvn4Q/Q6tL/C9PuW48n/wzGmvO
+iWDygWG7uLmx/UhoRzSmlSPEsU9/SZi8heDF1Q3XFklb3BWGF3jlJGCmLZ2G8hWU
+o7Y5ZDGbLYgx7PJN1B6F5Ep3jYZWHwzu1UTkXQZRA8azjx7JbiD5cLHcdUa6irl/
+YyZbf0E59Eaaq9iafLDfg0Xt94+hUqeL/Ikz236jTOhVqxILsus=
+=HTif
 -----END PGP SIGNATURE-----
